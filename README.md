@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="media/banner.jpg" alt="M4K-Pipeline, omslagsbild: namnet som neonskylt" width="100%">
+</p>
+
 # M4K Pipeline
 
 [![CI/CD Pipeline](https://github.com/Mattej-Petrovic/M4K-Pipeline/actions/workflows/pipeline.yml/badge.svg)](https://github.com/Mattej-Petrovic/M4K-Pipeline/actions/workflows/pipeline.yml)
@@ -182,6 +186,10 @@ Det sista jobbet körs alltid och kontrollerar om något av de tidigare jobben h
 Om något av dessa jobb fallerar skickas en Slack-alert med commitdata och länk till körningen. Det ger snabb återkoppling utan att man måste bevaka GitHub manuellt.
 
 ## Applikationen
+
+<p align="center">
+  <img src="media/01-start.jpg" alt="Startsidan Mission Control: pipelinens status, driftsiffror och länkar" width="100%">
+</p>
 
 Själva appen finns i [`index.js`](index.js) och är en lättviktig Express-tjänst med fokus på driftbarhet.
 
